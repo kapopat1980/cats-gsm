@@ -1,0 +1,38 @@
+{
+ "parked": {
+  "hours": 7.64,
+  "distinct_serving": 7,
+  "home_set": 7,
+  "alarms_after_learning": 0,
+  "hours_after_learning": 5.64,
+  "serving_changes_per_h": 7.6
+ },
+ "drives_theft_delay": {
+  "n=1": {
+   "starts": 907,
+   "detected_pct": 100,
+   "median_s": 23.0,
+   "within_60": 0.87,
+   "within_120": 0.99
+  },
+  "n=2": {
+   "starts": 907,
+   "detected_pct": 100,
+   "median_s": 57.0,
+   "within_60": 0.53,
+   "within_120": 0.94
+  },
+  "n=3": {
+   "starts": 907,
+   "detected_pct": 98,
+   "median_s": 95.0,
+   "within_60": 0.22,
+   "within_120": 0.7
+  }
+ },
+ "drive_serving_changes_per_h": [
+  166.2,
+  126.2,
+  150.8
+ ]
+}

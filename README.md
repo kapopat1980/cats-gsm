@@ -68,6 +68,14 @@ Run from the repository root (`PYTHONPATH=. python diag/<script>.py`):
 
 `world.py` now exposes `SIG_SP, SIG_TM, HYST, TA_NOISE, THIEF_F` (defaults reproduce all earlier results exactly).
 
+### Study F: real GSM logs (v1.3.0)
+
+`study_f/` tests the GPS-to-cell geometry on the public Doha logs of Oligeri et al. (not redistributed; see `study_f/README.md`). Result: the serving-cell rule as specified is not valid on a real network; a neighbour-cell centroid test is faster at equal false alarms.
+
 ## Cite
 
 See `CITATION.cff`. Released under the MIT licence.
+
+
+## Study F2 (own phone logs)
+`python3 study_f2/analyze_phone_logs.py PARKED.jsonl DRIVE1.jsonl DRIVE2.jsonl DRIVE3.jsonl` reproduces `results_study_f2/study_f2_results.json` from logs made with the phone kit (Termux). The raw logs contain locations and are not distributed.
